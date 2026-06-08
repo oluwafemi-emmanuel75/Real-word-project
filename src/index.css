@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  @apply outline-none focus:outline-none;
+}
+
+::selection {
+  @apply bg-slate-800 text-white;
+}
